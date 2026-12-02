@@ -225,9 +225,10 @@
   cursor: ew-resize;
   box-shadow: 0 0 0 1px rgba(237, 232, 223, .1), 0 30px 60px -20px rgba(0, 0, 0, .8);
 }
-/* Mobilde dar şerit yerine başlığın ve karşılama alanının ortası görünür */
+/* Mobilde görselin tamamını orijinal oranıyla göster. */
 @media (max-width: 719px) {
-  .compare__stage { aspect-ratio: 4 / 3; margin-inline: calc(var(--gutter) * -1); border-radius: 0; }
+  .compare__stage { margin-inline: calc(var(--gutter) * -1); border-radius: 0; }
+  .compare__stage .compare__img { object-fit: contain; }
   .compare__label--before { left: var(--gutter); }
   .compare__label--after { right: var(--gutter); }
 }
